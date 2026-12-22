@@ -686,7 +686,7 @@ public class GrantPermissionsActivity extends FragmentActivity
                         getApplication(),
                         mTargetPackage,
                         mTargetDeviceId,
-                        mRequestedPermissions,
+                        filterRequestedPermissionsForViewModel(mTargetPackage, mRequestedPermissions),
                         mSystemRequestedPermissions,
                         mSessionId,
                         oldState);
